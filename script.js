@@ -23,13 +23,11 @@ document.addEventListener('DOMContentLoaded', () => {
     const sections = document.querySelectorAll('section[id]');
     
     window.addEventListener('scroll', () => {
-        // Sticky Nav
+        // Sticky Nav with frosted-glass effect on scroll
         if (window.scrollY > 50) {
-            navbar.style.boxShadow = "0 5px 20px rgba(0,0,0,0.1)";
-            navbar.style.background = "rgba(255, 255, 255, 0.98)";
+            navbar.classList.add('scrolled');
         } else {
-            navbar.style.boxShadow = "0 2px 10px rgba(0,0,0,0.05)";
-            navbar.style.background = "rgba(255, 255, 255, 0.95)";
+            navbar.classList.remove('scrolled');
         }
 
         // Active Link Logic
